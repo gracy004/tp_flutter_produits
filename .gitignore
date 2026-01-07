@@ -1,0 +1,17 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# IDEs
+.idea/
+.vscode/
+
+# Firebase
+android/app/google-services.json
+
+# OS
+.DS_Store
+Thumbs.db
